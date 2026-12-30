@@ -1,4 +1,74 @@
 (function(){
+  // cards tilt toward the pointer, gold sheen follows
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine=window.matchMedia&&window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+  if(!reduce && fine){
+    [].slice.call(document.querySelectorAll('.card, .plan')).forEach(function(el){
+      el.addEventListener('pointerenter',function(){ el.classList.add('tilt'); });
+      el.addEventListener('pointermove',function(ev){
+        var r=el.getBoundingClientRect();
+        var px=(ev.clientX-r.left)/r.width-0.5;
+        var py=(ev.clientY-r.top)/r.height-0.5;
+        el.style.transform='perspective(820px) rotateX('+(-py*4.5).toFixed(2)+'deg) rotateY('+(px*5).toFixed(2)+'deg) translateY(-4px)';
+        el.style.setProperty('--mx',((px+0.5)*100).toFixed(1)+'%');
+        el.style.setProperty('--my',((py+0.5)*100).toFixed(1)+'%');
+        el.style.setProperty('--sx',(-60+px*90).toFixed(0)+'%');
+      });
+      el.addEventListener('pointerleave',function(){
+        el.classList.remove('tilt');
+        el.style.transform='';
+      });
+    });
+  }
+
+  // typed line — a pen writing and rewriting
+  var tw=document.querySelector('.typed .tw');
+  if(tw){
+    var WORDS=['النحو والصرف','البلاغة','النصوص والقراءة','قطع النحو','نماذج الوزارة'];
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduce){ tw.textContent=WORDS[0]; }
+    else{
+      var wi=0, ci=0, del=false;
+      (function step(){
+        var w=WORDS[wi];
+        tw.textContent=w.slice(0,ci);
+        if(!del){
+          if(ci<w.length){ ci++; setTimeout(step,70); }
+          else { del=true; setTimeout(step,1500); }
+        } else {
+          if(ci>0){ ci--; setTimeout(step,32); }
+          else { del=false; wi=(wi+1)%WORDS.length; setTimeout(step,220); }
+        }
+      })();
+    }
+  }
+
+  // numbers climb into view
+  var nums=document.querySelectorAll('[data-count]');
+  if(nums.length){
+    var run=function(el){
+      var target=parseFloat(el.getAttribute('data-count'));
+      var dec=parseInt(el.getAttribute('data-dec')||'0',10);
+      var suf=el.getAttribute('data-suffix')||'';
+      var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if(reduce){ el.textContent=target.toFixed(dec)+suf; return; }
+      el.textContent=(0).toFixed(dec)+suf;
+      var t0=null, dur=1500;
+      var tick=function(ts){
+        if(!t0) t0=ts;
+        var p=Math.min(1,(ts-t0)/dur);
+        var e=1-Math.pow(1-p,3);
+        el.textContent=(target*e).toFixed(dec)+suf;
+        if(p<1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    };
+    if('IntersectionObserver' in window){
+      var nio=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting){ run(e.target); nio.unobserve(e.target); } });},{threshold:.4});
+      [].slice.call(nums).forEach(function(el){ nio.observe(el); });
+    } else { [].slice.call(nums).forEach(run); }
+  }
+
   var rib=document.querySelector('.ribbon');
   if(rib){
     var tick=false;
