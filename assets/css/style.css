@@ -78,10 +78,10 @@ h1,h2,h3,h4{margin:0;line-height:1.4;font-weight:700}
 
 /* ---------- hero ---------- */
 .hero{position:relative;background:var(--ink);color:var(--parch);overflow:hidden;border-bottom:2px solid var(--gold)}
-.hero::before{content:"";position:absolute;inset:0;background:
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:
   radial-gradient(48% 62% at 22% 28%,rgba(228,193,105,.20),transparent 70%),
   radial-gradient(40% 50% at 82% 78%,rgba(195,155,60,.13),transparent 72%);}
-.hero::after{content:"";position:absolute;inset:0;opacity:.16;
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.16;
   background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'><path d='M30 0 L60 30 L30 60 L0 30 Z' fill='none' stroke='%23C39B3C' stroke-width='.6'/></svg>");
   background-size:60px 60px;mask-image:radial-gradient(70% 60% at 50% 40%,#000,transparent 80%)}
 .hero-in{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;padding:3.6rem 26px 4rem}
@@ -212,7 +212,7 @@ h1,h2,h3,h4{margin:0;line-height:1.4;font-weight:700}
 .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:2.6rem;align-items:center}
 @media(max-width:860px){.about{grid-template-columns:1fr}}
 .about-img{position:relative;display:grid;place-items:center}
-.about-img .halo{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,rgba(228,193,105,.35),transparent 65%)}
+.about-img .halo{position:absolute;inset:0;pointer-events:none;border-radius:50%;background:radial-gradient(circle,rgba(228,193,105,.35),transparent 65%)}
 .about-img img{border-radius:50%;border:2px solid var(--gold);padding:6px;background:#0B0A08;position:relative;width:min(320px,80%)}
 .about h2{font-family:var(--display);font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.5;margin:.5rem 0 .8rem}
 .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1.3rem}
@@ -222,7 +222,7 @@ h1,h2,h3,h4{margin:0;line-height:1.4;font-weight:700}
 
 /* ---------- footer (arrangement from the Ahmed Ashraf demo) ---------- */
 .ft{position:relative;overflow:hidden;background:var(--ink);border-top:1px solid rgba(228,193,105,.28);padding-top:clamp(38px,5vw,62px)}
-.ft::before{content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,transparent,rgba(228,193,105,.5),transparent)}
+.ft::before{content:"";position:absolute;inset:0 0 auto;pointer-events:none;height:1px;background:linear-gradient(90deg,transparent,rgba(228,193,105,.5),transparent)}
 .ft-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 14% 0%,rgba(228,193,105,.10),transparent 46%)}
 .ft .wrap{position:relative;z-index:2}
 .ft-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,88px)}
@@ -263,7 +263,7 @@ h1,h2,h3,h4{margin:0;line-height:1.4;font-weight:700}
 
 /* ---------- inner page head ---------- */
 .phead{background:var(--ink);color:var(--parch);padding:2.8rem 0 3rem;position:relative;overflow:hidden;border-bottom:2px solid var(--gold)}
-.phead::before{content:"";position:absolute;inset:0;background:radial-gradient(46% 70% at 78% 20%,rgba(228,193,105,.16),transparent 70%)}
+.phead::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(46% 70% at 78% 20%,rgba(228,193,105,.16),transparent 70%)}
 .phead .wrap{position:relative;text-align:center}
 .phead h1{font-family:var(--display);font-size:clamp(1.8rem,3.6vw,2.9rem);line-height:1.5}
 .phead p{color:#CFC3AC;max-width:42rem;margin:.7rem auto 0;font-size:.96rem}
@@ -343,7 +343,7 @@ table.tbl td{padding:.5rem .3rem;border-bottom:1px solid var(--line);color:var(-
 .word:nth-child(3){animation-delay:.95s}
 .word:nth-child(4){animation-delay:1.15s}
 .word .tag{position:relative}
-.word .tag::after{content:"";position:absolute;top:0;inset-inline:0;height:1px;background:var(--gold-2);transform:scaleX(0);transform-origin:right;animation:rule .5s both}
+.word .tag::after{content:"";position:absolute;pointer-events:none;top:0;inset-inline:0;height:1px;background:var(--gold-2);transform:scaleX(0);transform-origin:right;animation:rule .5s both}
 .word:nth-child(1) .tag::after{animation-delay:.8s}
 .word:nth-child(2) .tag::after{animation-delay:1s}
 .word:nth-child(3) .tag::after{animation-delay:1.2s}
