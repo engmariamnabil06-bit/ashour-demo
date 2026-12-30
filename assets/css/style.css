@@ -199,8 +199,16 @@ h1,h2,h3,h4{margin:0;line-height:1.4;font-weight:700}
 @media(max-width:980px){.plans{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.plans{grid-template-columns:1fr}}
 .plan{background:#FBF6EA;border:1px solid var(--line-gold);padding:1.3rem;display:flex;flex-direction:column;gap:.6rem;position:relative}
-.plan.pick{border-color:var(--gold-3);box-shadow:0 20px 44px -32px rgba(140,107,34,.9)}
-.plan.pick::after{content:"الأكثر طلبًا";position:absolute;top:-11px;inset-inline-start:1rem;background:var(--gold);color:var(--ink);font-size:.68rem;padding:.15rem .6rem;font-weight:600}
+.plan.pick{background:linear-gradient(165deg,#E4C169,#C39B3C 62%,#B48A2E);border-color:var(--gold-3);color:var(--ink);box-shadow:0 22px 46px -30px rgba(140,107,34,.95)}
+.plan.pick h4{color:var(--ink)}
+.plan.pick .price{color:var(--ink)}
+.plan.pick .price small{color:rgba(18,16,13,.72)}
+.plan.pick ul{color:rgba(18,16,13,.86)}
+.plan.pick ul li::before{color:var(--ink)}
+.plan.pick .btn.gold{background:var(--ink);color:var(--parch);border-color:var(--ink)}
+.plan.pick .btn.gold:hover{background:#000;color:#fff}
+.pick-tag{display:inline-block;align-self:flex-start;background:#12100D;color:#E4C169;font-size:.66rem;letter-spacing:.02em;padding:.16rem .55rem;font-weight:600;margin-bottom:.1rem;z-index:3}
+.plan.pick::before{background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.30) 48%,rgba(255,255,255,.12) 52%,transparent 62%)}
 .plan h4{font-family:var(--display);font-size:1.1rem}
 .plan .price{font-family:var(--display);font-size:1.9rem;color:var(--ink);line-height:1.3}
 .plan .price small{font-family:var(--sans);font-size:.72rem;color:var(--muted)}
