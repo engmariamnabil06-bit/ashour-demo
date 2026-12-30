@@ -177,7 +177,7 @@ def nav():
     <div class="nav-cta"><a class="btn ghost sm" href="login.html">دخول الطلبة</a><a class="btn gold sm" href="{T['wa']}" target="_blank" rel="noopener">احجز حصة</a></div>
     <button class="burger" aria-label="القائمة" onclick="document.querySelector('.mnav').classList.toggle('open')">☰</button>
   </div>
-  <div class="mnav">{links}</div>
+  <div class="mnav">{links}<div class="mnav-cta"><a class="btn ghost sm" href="login.html">دخول الطلبة</a><a class="btn gold sm" href="{T['wa']}" target="_blank" rel="noopener">احجز حصة</a></div></div>
 </header>
 '''
 
