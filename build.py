@@ -155,8 +155,10 @@ def head(title, desc):
 <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/mark-180.png">
 <link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.className+=" js";</script>
 </head>
 <body>
+<div class="ribbon" aria-hidden="true"></div>
 '''
 
 def brand():
@@ -206,7 +208,7 @@ def footer():
         <a href="{T['fb']}" target="_blank" rel="noopener">مجموعة فيسبوك</a>
       </div>
     </div>
-    <div class="ft-bot"><span>© 2026 النحو أسهل · أستاذ {T['name']}</span><span>Powered by Edukova · Built by Mariam Nabil Awad</span></div>
+    <div class="ft-bot"><span>© 2026 النحو أسهل · أستاذ {T['name']}</span><span>تصميم وتطوير <a href="https://mariamnabilawad.vercel.app/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">مريم نبيل عوض</a></span></div>
   </div>
 </footer>
 <script src="assets/js/app.js"></script>
@@ -237,6 +239,7 @@ def page_index():
     </div>
     <div class="board">
       <div class="board-h"><span>لوحة الإعراب</span><b>الجملة الأولى</b></div>
+      <span class="scan" aria-hidden="true"></span>
       <div class="ibarab">
         <div class="word"><span class="w">الطالبُ</span><span class="tag">مبتدأ<small>مرفوع بالضمة</small></span></div>
         <div class="word"><span class="w">المجتهدُ</span><span class="tag">نعت<small>مرفوع بالضمة</small></span></div>

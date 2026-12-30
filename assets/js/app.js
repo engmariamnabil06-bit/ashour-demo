@@ -1,10 +1,46 @@
 (function(){
+  var rib=document.querySelector('.ribbon');
+  if(rib){
+    var tick=false;
+    var upd=function(){
+      tick=false;
+      var h=document.documentElement.scrollHeight-window.innerHeight;
+      var p=h>0?Math.min(1,window.scrollY/h):0;
+      rib.style.transform='scaleX('+p.toFixed(4)+')';
+    };
+    window.addEventListener('scroll',function(){ if(!tick){tick=true;requestAnimationFrame(upd);} },{passive:true});
+    upd();
+  }
+
+  var AUTO='.sec-head, .card, .libcard, .plan, .panel, .fact, .unit, .about-img, .about > div, .exam, .kpi, .board, .orn, .hero-meta';
+  [].slice.call(document.querySelectorAll(AUTO)).forEach(function(el){ if(!el.classList.contains('rv')) el.classList.add('rv'); });
   var rvs=document.querySelectorAll('.rv');
   if('IntersectionObserver' in window && rvs.length){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -6% 0px',threshold:.06});
-    rvs.forEach(function(el){io.observe(el);});
+    rvs.forEach(function(el){
+      var sibs=[].slice.call(el.parentNode.children).filter(function(c){return c.classList.contains('rv');});
+      var i=sibs.indexOf(el);
+      el.style.transitionDelay=(Math.min(i,6)*70)+'ms';
+      io.observe(el);
+    });
   } else { rvs.forEach(function(el){el.classList.add('in');}); }
-  setTimeout(function(){rvs.forEach(function(el){el.classList.add('in');});},1200);
+  setTimeout(function(){rvs.forEach(function(el){el.classList.add('in');});},1400);
+
+  // pointer light on cards and panels (throttled to a frame)
+  var hot=document.querySelectorAll('.card, .libcard, .plan, .panel');
+  var raf=null, last=null;
+  function apply(){
+    raf=null; if(!last) return;
+    var el=last.el, r=el.getBoundingClientRect();
+    el.style.setProperty('--mx', ((last.x-r.left)/r.width*100)+'%');
+    el.style.setProperty('--my', ((last.y-r.top)/r.height*100)+'%');
+  }
+  [].slice.call(hot).forEach(function(el){
+    el.addEventListener('pointermove', function(ev){
+      last={el:el,x:ev.clientX,y:ev.clientY};
+      if(!raf) raf=requestAnimationFrame(apply);
+    });
+  });
 
   var ltitle=document.getElementById('ltitle');
   if(ltitle && window.LESSONS){
