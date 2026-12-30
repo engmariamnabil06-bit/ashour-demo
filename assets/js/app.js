@@ -181,4 +181,13 @@
     var clock=document.getElementById('clock'),left=600;
     setInterval(function(){ if(left<=0)return; left--; var m=Math.floor(left/60),s=left%60; clock.textContent=(m<10?'0':'')+m+':'+(s<10?'0':'')+s; },1000);
   }
+
+  var mk=document.getElementById('mkexam');
+  if(mk){
+    mk.addEventListener('click',function(){
+      var o=document.getElementById('mkout');
+      if(o){o.innerHTML='الامتحان اتجهز: 6 أسئلة على «اسم الفاعل» — <a href="exam.html" style="color:inherit;text-decoration:underline">شوف الامتحان</a>';}
+      mk.textContent='اتجهز ✓';
+    });
+  }
 })();

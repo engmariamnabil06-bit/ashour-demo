@@ -196,7 +196,7 @@ def footer():
         </div>
         <p class="ft-tag">النحو أسهل · لغة عربية لجميع المراحل</p>
         <div class="ft-credit">
-          <a class="ft-name" href="https://mariamnabilawad.vercel.app/" target="_blank" rel="noopener">Built by Mariam Nabil <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+          <a class="ft-name" href="https://mariamnabilawad.vercel.app/" target="_blank" rel="noopener">Built by Mariam Nabil Awad <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
         </div>
         <div class="ft-h">تواصل</div>
         <ul class="ft-rows">
@@ -509,16 +509,16 @@ def page_plans():
 <section class="sec">
   <div class="wrap">
     <div class="plans">
-      <div class="plan"><h4>المراجعة</h4><div class="price">100 <small>ج</small></div><ul><li>مراجعة النحو كاملة</li><li>النماذج محلولة</li><li>امتحان نهائي</li></ul><a class="btn ghost sm" href="login.html">اشترك</a></div>
-      <div class="plan"><h4>كورس النحو</h4><div class="price">250 <small>ج</small></div><ul><li>كل دروس النحو</li><li>قطع نحو مجابة</li><li>امتحانات على كل باب</li></ul><a class="btn ghost sm" href="login.html">اشترك</a></div>
-      <div class="plan pick"><h4>باقة الترم</h4><div class="price">400 <small>ج / ترم</small></div><ul><li>كل حصص الصف</li><li>كل الامتحانات</li><li>قطع النحو والتدريبات</li><li>متابعة في لوحة الطالب</li></ul><a class="btn gold sm" href="login.html">اشترك</a></div>
-      <div class="plan"><h4>باقة السنة</h4><div class="price">700 <small>ج / سنة</small></div><ul><li>كل حاجة طول السنة</li><li>المكتبة كاملة</li><li>مراجعة آخر السنة</li></ul><a class="btn ghost sm" href="login.html">اشترك</a></div>
+      <div class="plan"><h4>المراجعة</h4><div class="price">100 <small>ج</small></div><ul><li>مراجعة النحو كاملة</li><li>النماذج محلولة</li><li>امتحان نهائي</li></ul><a class="btn ghost sm" href="{T['wa']}?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9" target="_blank" rel="noopener">اشترك</a></div>
+      <div class="plan"><h4>كورس النحو</h4><div class="price">250 <small>ج</small></div><ul><li>كل دروس النحو</li><li>قطع نحو مجابة</li><li>امتحانات على كل باب</li></ul><a class="btn ghost sm" href="{T['wa']}?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D9%83%D9%88%D8%B1%D8%B3%20%D8%A7%D9%84%D9%86%D8%AD%D9%88" target="_blank" rel="noopener">اشترك</a></div>
+      <div class="plan pick"><h4>باقة الترم</h4><div class="price">400 <small>ج / ترم</small></div><ul><li>كل حصص الصف</li><li>كل الامتحانات</li><li>قطع النحو والتدريبات</li><li>متابعة في لوحة الطالب</li></ul><a class="btn gold sm" href="{T['wa']}?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B1%D9%85" target="_blank" rel="noopener">اشترك</a></div>
+      <div class="plan"><h4>باقة السنة</h4><div class="price">700 <small>ج / سنة</small></div><ul><li>كل حاجة طول السنة</li><li>المكتبة كاملة</li><li>مراجعة آخر السنة</li></ul><a class="btn ghost sm" href="{T['wa']}?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D8%AA%D8%B1%D9%83%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9" target="_blank" rel="noopener">اشترك</a></div>
     </div>
     <div class="lib" style="margin-top:2rem">
       <div class="libcard"><h3>حصة أونلاين مباشرة</h3><p>حصة فردية أو مع مجموعة، ميعاد يناسبك، وحجز على واتساب.</p><a href="{T['wa']}" target="_blank" rel="noopener">احجز على واتساب: {T['phone']}</a></div>
       <div class="libcard"><h3>الدفع</h3><p>فودافون كاش أو إنستاباي على رقم المنصة، والاشتراك بيتفتح بعد التأكيد. ولو حصلت مشكلة في الدفع كلّم الأستاذ على واتساب.</p><a href="{T['wa']}" target="_blank" rel="noopener">تواصل على واتساب</a></div>
     </div>
-    <p class="note" style="text-align:center">الأسعار مبدئية وبتتظبط من لوحة المدرس.</p>
+    <p class="note" style="text-align:center">الأسعار مبدئية وبتتظبط من لوحة المدرس. الدفع الأونلاين مش مفعّل في الديمو — زرار «اشترك» بيفتح واتساب الأستاذ.</p>
   </div>
 </section>
 </main>
@@ -532,6 +532,7 @@ def page_login():
   <form class="auth-card" onsubmit="event.preventDefault();location.href='dashboard.html'">
     <h1>دخول الطلبة</h1>
     <p>ادخل على لوحتك: الحصص، الامتحانات، ووقفت فين.</p>
+    <p class="note" style="text-align:center">الدخول هنا تجريبي للعرض — مفيش حسابات حقيقية متصلة، وأي بيانات بتفتح لوحة الطالب كنموذج.</p>
     <div class="field"><label>الإيميل أو رقم الموبايل</label><input type="text" placeholder="name@example.com"></div>
     <div class="field"><label>كلمة السر</label><input type="password" placeholder="••••••••"></div>
     <button class="btn gold" style="width:100%" type="submit">دخول</button>
@@ -545,7 +546,8 @@ def page_login():
 def page_dashboard():
     body=f'''{nav()}
 <main>
-<section class="phead"><div class="wrap"><div class="crumbs"><a href="index.html">الرئيسية</a><span>·</span><span>لوحة الطالب</span></div><h1>لوحة الطالب</h1><p>وقفت فين، واللي بعده، ودرجة آخر امتحان.</p></div></section>
+<section class="phead"><div class="wrap"><div class="crumbs"><a href="index.html">الرئيسية</a><span>·</span><span>لوحة الطالب</span></div><h1>لوحة الطالب</h1><p>وقفت فين، واللي بعده، ودرجة آخر امتحان.</p>
+  <p class="note" style="margin-top:.4rem">الأرقام دي بيانات تجريبية للعرض، مش حساب طالب حقيقي.</p></div></section>
 <section class="sec tight"><div class="wrap">
   <dl class="kpis">
     <div class="kpi"><dt>آخر امتحان</dt><dd>5 / 6</dd></div>
@@ -597,8 +599,8 @@ def page_teacher():
       <p style="font-size:.88rem;color:var(--muted)">اختار الصف والدرس، حدد عدد الأسئلة، والمنصة تجهز الأسئلة وتصحح لوحدها.</p>
       <div class="field" style="margin-top:.8rem"><label>الدرس</label><input value="اسم الفاعل — ثالثة إعدادي" readonly></div>
       <div class="field"><label>عدد الأسئلة</label><input value="6" readonly></div>
-      <button class="btn gold sm" type="button">تجهيز الامتحان</button>
-      <p class="note">ده شكل اللوحة في الديمو — الأزرار مش شغالة.</p>
+      <button class="btn gold sm" type="button" id="mkexam">تجهيز الامتحان</button>
+      <p class="note" id="mkout">في الديمو الأزرار بتعمل الشكل بس — دي معاينة لوحة المدرس.</p>
     </div>
   </div>
 </div></section>
